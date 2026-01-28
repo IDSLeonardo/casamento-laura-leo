@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  // Apontando para o seu servidor na nuvem
+  // TEM que ser o link do Render, sem barra no final
   baseURL: 'https://casamento-backend-zlk5.onrender.com/api', 
 });
 
