@@ -34,9 +34,9 @@ module.exports = {
           
           // Mantemos as URLs, mas tiramos a obrigatoriedade do retorno automático
           back_urls: {
-            success: 'http://localhost:5173', 
-            failure: 'http://localhost:5173',
-            pending: 'http://localhost:5173',
+            success: 'https://casamento-laura-f5ddnx4od-idsleonardos-projects.vercel.app/',
+            failure: 'https://casamento-laura-f5ddnx4od-idsleonardos-projects.vercel.app/',
+            pending: 'https://casamento-laura-f5ddnx4od-idsleonardos-projects.vercel.app/',
           },
           // REMOVI A LINHA: auto_return: 'approved'
         }
