@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql" // Mudamos aqui!
+  url      = env("DATABASE_URL")
+}
+
+model Gift {
+  id          String   @id @default(uuid())
+  title       String
+  description String?
+  price       Float
+  image       String   @default("https://via.placeholder.com/300")
+  status      String   @default("available")
+  paymentId   String?
+  createdAt   DateTime @default(now())
+}
+
+model Admin {
+  id       String @id @default(uuid())
+  username String @unique
+  password String
+}
